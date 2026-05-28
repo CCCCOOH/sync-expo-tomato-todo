@@ -1,0 +1,61 @@
+{
+  "expo": {
+    "name": "番茄专注",
+    "slug": "sync-todo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "scheme": "sync-todo",
+    "backgroundColor": "#1C1B1F",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.synctodo.app"
+    },
+    "android": {
+      "backgroundColor": "#1C1B1F",
+      "package": "com.synctodo.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#6750A4",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_SPECIAL_USE",
+        "VIBRATE",
+        "POST_NOTIFICATIONS",
+        "SCHEDULE_EXACT_ALARM",
+        "RECEIVE_BOOT_COMPLETED",
+        "WAKE_LOCK"
+      ],
+      "foregroundServiceType": "specialUse",
+      "notification": {
+        "icon": "./assets/icon.png",
+        "color": "#6750A4"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-task-manager",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#6750A4",
+          "defaultChannel": "timer-focus"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "notification": {
+      "icon": "./assets/icon.png",
+      "color": "#6750A4"
+    }
+  }
+}

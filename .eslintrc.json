@@ -1,0 +1,33 @@
+{
+  "root": true,
+  "extends": [
+    "expo",
+    "eslint:recommended"
+  ],
+  "parserOptions": {
+    "ecmaVersion": 2024,
+    "sourceType": "module",
+    "ecmaFeatures": {
+      "jsx": true
+    }
+  },
+  "env": {
+    "es2024": true,
+    "node": true,
+    "jest": true
+  },
+  "rules": {
+    "no-unused-vars": "warn",
+    "no-console": "warn"
+  },
+  "ignorePatterns": [
+    "node_modules",
+    "dist",
+    "web-build",
+    ".expo",
+    "android",
+    "ios",
+    "babel.config.js",
+    "metro.config.js"
+  ]
+}
